@@ -8,6 +8,21 @@ The skill helps ZedBiz VPS1 shared-wiki OpenClaw agents research tool and progra
 
 Use `z-agent-knowledge-mapper` instead for VPS2 agents, VPS3/Hermes agents, Rocky/VPS4 agents, agent-local wiki setups, mirrored wiki setups, or custom knowledge stores.
 
+## When to Use and Action Limits
+
+Use this skill for authorized VPS1 shared-wiki documentation research. Do not use it as a general Notion swipe-filing process or for unsupported local/custom wiki setups. Keep secrets and restricted source material out of shared records; obtain approval for transfers or access outside the assignment.
+
+## Validate Before Installation
+
+Run the current Z AI Skill Developer repository validator, build the minimal package with scripts/build_package.sh, and validate the generated package before any authorized installation. A source update does not establish a new runtime pilot.
+
+## Maintained Notion SOP
+
+- [Z-Support-Doc-Ingestion-Skill-SOP](https://app.notion.com/p/389a3e33d58180ea8188d1030c070075)
+
+Notion maintains the operating SOP; this repository maintains the skill files and supporting resources. Read the complete current skill folder, including the references required by the task. GitHub publication does not prove installation or a live runtime test.
+
+
 ## Source Of Truth
 
 The Notion [Support-Doc-Ingestion-SOP](https://app.notion.com/p/389a3e33d58180ea8188d1030c070075) is the operational source for assignment, approval, ownership, and completion. This repository is the technical source for `SKILL.md`, adapter metadata, deployable package, and validation evidence. `docs/sop-reference.md` is a concise operational reference.
